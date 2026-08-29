@@ -10,6 +10,6 @@ We wanted to examine X and Y. During data gathering, it came to our attention th
 The analysis concluded that X is significantly correlated to Y even when controlling for Z.
 
 # Running the analysis
-To access the data, download the files from <google drive link> and put them in the `data` folder before running the code.
+To access the data, download the files from [google drive link] and put them in the `data` folder before running the code.
 
 To run the analysis, go to this Jupyter notebook: https://github.com/Mkranj/example_analysis/blob/main/source/main_notebook.ipynb.
